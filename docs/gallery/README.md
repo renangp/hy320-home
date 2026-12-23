@@ -1,11 +1,13 @@
 # Galeria
 
-Maquetes sanitizadas, sem dados pessoais.
+Maquetes reais do projeto, sanitizadas sem dados pessoais.
 
-![Azul noite](01-preview-azul-noite.svg)
+![Azul noite](01-azul-noite.png)
 
-![Cores](02-cores.svg)
+![Cores](02-cores.png)
 
-![Preto puro](03-preto-puro.svg)
+![Dock](03-dock.png)
 
-![Roxo profundo](04-roxo-profundo.svg)
+![Montserrat](04-montserrat.png)
+
+![Translúcido](05-translucido.png)
