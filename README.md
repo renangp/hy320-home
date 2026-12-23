@@ -2,7 +2,7 @@
 
 Launcher leve e sem anúncios para o projetor **HY320 (`t950s_be311`, Android 13, 2 GB de RAM, 1280×720)**, feita em Java puro, sem dependências e sem Gradle. APK com menos de 1 MB.
 
-![Prévia](docs/preview.png)
+![Prévia](docs/preview.svg)
 
 > A imagem acima é a maquete aprovada do visual; na tela real entram os ícones verdadeiros dos apps instalados.
 
@@ -46,7 +46,7 @@ O script gera `out/HY320Home-v3.7.apk` assinado com uma chave debug local criada
 ## Personalizar
 
 - **Cidade do clima:** em `MainActivity.java`, ajuste latitude/longitude na URL do Open-Meteo e o nome exibido.
-- **Cor do fundo/dock:** gradiente e cor do dock ficam no início de `MainActivity.java`. Outras cores testadas: ![Cores](docs/colors.png)
+- **Cor do fundo/dock:** gradiente e cor do dock ficam no início de `MainActivity.java`. Outras cores testadas: ![Cores](docs/colors.svg)
 - **Ordem do dock:** HDMI, YouTube, Play Store, Projeção e Configurações.
 
 ## Compatibilidade
