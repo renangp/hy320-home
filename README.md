@@ -22,7 +22,11 @@ Launcher leve e sem anúncios para o projetor **HY320 (`t950s_be311`, Android 13
 
 ## Instalação
 
-Instale o APK da pasta `release/` pelo método oficial do fabricante do seu aparelho e abra a HY320 Home como app comum para testar antes de defini-la como tela inicial. Mantenha a Home de fábrica como fallback até testar a tecla Home física e um reinício completo.
+Instale o APK pelo método oficial do fabricante do seu aparelho e abra a HY320 Home como app comum para testar antes de defini-la como tela inicial. Mantenha a Home de fábrica como fallback até testar a tecla Home física e um reinício completo.
+
+### Se o aparelho pedir para escolher a tela inicial a cada reinício
+
+Neste firmware a escolha de Home pode não persistir enquanto as telas iniciais de fábrica continuam ativas concorrendo nas categorias `HOME` e `HOME.JM`. Depois de testar a HY320 Home, a solução comprovada é desativar de forma reversível somente as telas iniciais de fábrica concorrentes (`com.htc.htclauncherhighenglishd08` e `com.jm.jmlauncher`), deixando a HY320 Home como única opção real; a `FallbackHome` do sistema permanece. Para voltar atrás, reative os dois pacotes de fábrica e defina a tela inicial original novamente. Não desinstale pacotes do sistema para isso.
 
 ## Permissões e por quê
 

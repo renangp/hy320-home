@@ -763,9 +763,9 @@ public class MainActivity extends Activity {
     private void updateClock() {
         Calendar now = Calendar.getInstance();
         int hour = now.get(Calendar.HOUR_OF_DAY);
-        greetingView.setText(hour < 6 ? "BOA MADRUGADA, RENAN"
-                : hour < 12 ? "BOM DIA, RENAN"
-                : hour < 18 ? "BOA TARDE, RENAN" : "BOA NOITE, RENAN");
+        greetingView.setText(hour < 6 ? "BOA MADRUGADA"
+                : hour < 12 ? "BOM DIA"
+                : hour < 18 ? "BOA TARDE" : "BOA NOITE");
         clockView.setText(new SimpleDateFormat("HH:mm", Locale.forLanguageTag("pt-BR"))
                 .format(now.getTime()));
         String date = new SimpleDateFormat("EEEE, d 'de' MMMM",
