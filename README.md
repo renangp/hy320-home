@@ -2,7 +2,7 @@
 
 Launcher leve e sem anúncios para o projetor **HY320 (`t950s_be311`, Android 13, 2 GB de RAM, 1280×720)**, feita em Java puro, sem dependências e sem Gradle. APK com menos de 1 MB.
 
-![Prévia](docs/gallery/01-azul-noite.png)
+![Prévia](docs/gallery/01-azul-noite.svg)
 
 > A imagem acima é a maquete aprovada do visual; na tela real entram os ícones verdadeiros dos apps instalados.
 

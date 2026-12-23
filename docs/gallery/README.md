@@ -2,12 +2,12 @@
 
 Maquetes reais do projeto, sanitizadas sem dados pessoais.
 
-![Azul noite](01-azul-noite.png)
+![Azul noite](01-azul-noite.svg)
 
-![Cores](02-cores.png)
+![Cores](02-cores.svg)
 
-![Dock](03-dock.png)
+![Dock](03-dock.svg)
 
-![Montserrat](04-montserrat.png)
+![Montserrat](04-montserrat.svg)
 
-![Translúcido](05-translucido.png)
+![Translúcido](05-translucido.svg)
